@@ -1,0 +1,98 @@
+{
+  "run_hub_on_startup": true,
+  "hub_port": 31950,
+  "services": {
+    "autoposter": {
+      "id": "autoposter",
+      "name": "AutoPoster Studio",
+      "subtitle": "Multi-Platform Shorts & Video Scheduler (FastAPI + Worker)",
+      "workdir": "./apps/AutoPoster",
+      "port": 17420,
+      "auto_start": true,
+      "accent": "#3b82f6"
+    },
+    "autoclipper": {
+      "id": "autoclipper",
+      "name": "GTA VI AI AutoClipper",
+      "subtitle": "24/7 Twitch Stream Clipper & Viral Auto-Poster (Qwen2.5-VL + Whisper)",
+      "workdir": "./apps/autoClipper",
+      "port": 17430,
+      "auto_start": true,
+      "accent": "#8b5cf6"
+    },
+    "trading_bot": {
+      "id": "trading_bot",
+      "name": "Argon Quant V5 Trading Bot",
+      "subtitle": "400+ Market Mover-Hopper & Paper Quant Engine",
+      "workdir": "./apps/trading-bot",
+      "port": 23847,
+      "auto_start": true,
+      "accent": "#10b981"
+    },
+    "hermes": {
+      "id": "hermes",
+      "name": "Hermes Agent",
+      "subtitle": "Local Autonomous Director & Agent Gateway (llama.cpp Backend)",
+      "workdir": "./apps/ai-agent",
+      "port": 9119,
+      "auto_start": true,
+      "accent": "#f59e0b"
+    },
+    "openclaw": {
+      "id": "openclaw",
+      "name": "OpenClaw Autonomous Agent",
+      "subtitle": "24/7 Local Agent Gateway (llama.cpp Backend)",
+      "workdir": "./apps/ai-agent",
+      "port": 29418,
+      "auto_start": false,
+      "accent": "#a855f7"
+    },
+    "orchestrator": {
+      "id": "orchestrator",
+      "name": "Phone Orchestrator",
+      "subtitle": "Android App + 24/7 Cloud Relay + Local Web UI",
+      "workdir": "./apps/orchestrator",
+      "port": 8787,
+      "auto_start": true,
+      "accent": "#0ea5e9"
+    }
+  },
+  "ai_models": {
+    "qwen3_tts": {
+      "id": "qwen3_tts",
+      "name": "Qwen3-TTS 0.6B GPU Server",
+      "subtitle": "On-Demand CUDA Voice Server (Auto-Opened via ServiceHub • /v1/audio)",
+      "workdir": "./apps/tts_lab",
+      "port": 8880,
+      "auto_start": false,
+      "accent": "#ec4899"
+    },
+    "llamacpp": {
+      "id": "llamacpp",
+      "name": "llama.cpp Local MoE Engine",
+      "subtitle": "Local GGUF Model Server (64K Context • KV q8_0)",
+      "workdir": "./llama-cpp",
+      "port": 8080,
+      "auto_start": false,
+      "accent": "#06b6d4",
+      "model_path": "./models/model.gguf",
+      "alias": "Local-MoE",
+      "ctx_size": 65536,
+      "kv_type": "q8_0",
+      "fit_target": 512,
+      "no_mmproj": true,
+      "reasoning": "off",
+      "load_mode": "none",
+      "flash_attn": "on"
+    }
+  },
+  "power_meter": {
+    "base_system_watts": 30.0,
+    "psu_efficiency": 0.86,
+    "kwh_cost": 0.18,
+    "currency": "€",
+    "show_floating_meter": false,
+    "floating_x": null,
+    "floating_y": null
+  }
+}

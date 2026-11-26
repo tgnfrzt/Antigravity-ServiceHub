@@ -1,0 +1,7 @@
+config.json
+logs/
+power_history.json
+__pycache__/
+*.pyc
+.env
+.env.*
